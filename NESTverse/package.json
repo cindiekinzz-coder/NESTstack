@@ -1,0 +1,12 @@
+{
+  "name": "@neststack/verse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Transport-neutral, isolated NEST network foundation prototype",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node demo/run.mjs"
+  }
+}
